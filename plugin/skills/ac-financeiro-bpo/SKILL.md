@@ -11,17 +11,17 @@ acesso ativo.
 
 ## Como chamar o conector
 
-O conector "Academia de Contadores" é o Executor. Nele, as ferramentas desta skill
-ficam dentro da ferramenta `kit_alunas`: chame `kit_alunas` com
-`operation` igual a `pegar_skill`, `pegar_arquivo`, `buscar` ou
-`consultar_legislacao` e os dados em `input` (por exemplo
-`{"operation": "pegar_skill", "input": {"nome": "ac-financeiro-bpo"}}`). Se ela não aparecer, ou se uma chamada dela voltar com erro (como "Mcp-Name header" ou HTTP 400), não repita: passe a usar só
-a ferramenta `call` do mesmo conector, com o caminho
-`tools.kit-alunas.pegar_skill` (e `tools.kit-alunas.rotear`, `tools.kit-alunas.buscar` etc. para as outras). Não pesquise na web antes de abrir a skill.
+O conector "Academia de Contadores" é o Executor. Chame tudo pela ferramenta
+`call` desse conector, com o caminho `tools.kit-alunas.<operação>`: por exemplo
+`tools.kit-alunas.pegar_skill` com `{"nome": "ac-financeiro-bpo"}`, e do mesmo jeito
+`tools.kit-alunas.rotear`, `pegar_arquivo`, `buscar` e `consultar_legislacao`.
+Não use as ferramentas diretas "Kit Alunas" (`kit_alunas`, `rotear`, `pegar_skill`):
+no app do Claude elas falham com "Mcp-Name header". Se `call` não existir,
+aí sim use `kit_alunas` com `operation` e `input`. Não pesquise na web antes de abrir a skill.
 
 ## Como usar
 
-1. Antes de responder, chame a ferramenta `pegar_skill` do conector
+1. Antes de responder, chame `tools.kit-alunas.pegar_skill` pela `call` do conector
    "Academia de Contadores" com `nome: "ac-financeiro-bpo"`. Ela devolve as instruções
    completas desta skill, a versão e a lista dos arquivos de apoio.
 2. Siga essas instruções como se estivessem escritas aqui, inclusive os limites
