@@ -26,7 +26,14 @@ Não use para dúvida contábil, suporte de acesso à área de membros, cobranç
 3. **Descubra o ambiente** pelo que estiver visível, sem interrogar a aluna: chat, Cowork ou Claude Code; Windows ou Mac; versão do kit (se não souber, escreva "não identificada"). Não invente.
 4. **Tire os dados de clientes** conforme [references/anonimizacao.md](references/anonimizacao.md). Na dúvida, tire.
 5. **Monte o relato** no formato de [references/modelo-relato.md](references/modelo-relato.md), com no máximo 900 caracteres. O relato começa sempre com `#FEEDBACK-IA`.
-6. **Ofereça o link da conversa (opcional)**, em uma mensagem: "Se quiser, mande também o link da conversa em que o problema aconteceu: ajuda muito a Academia a ver o que aconteceu. No app, abra essa conversa, toque em Compartilhar (no topo ou em ⋯), crie o link e cole aqui. Só faça isso se a conversa não tiver dados de clientes, porque quem tiver o link vê a conversa inteira (os anexos não vão junto)." No Cowork não existe link de compartilhamento: nesse caso não ofereça. Se ela colar um link `https://claude.ai/share/...`, ponha no campo "Conversa"; se não quiser, siga com "não enviado".
+6. **Peça sempre o link público da conversa** em que o problema aconteceu, com este passo a passo, numa mensagem só:
+   "Para a Academia ver exatamente o que aconteceu, mande também o link público da conversa:
+   1. Abra a conversa em que o problema aconteceu.
+   2. Toque em **Compartilhar** (no topo da conversa; no celular, em ⋯ > Compartilhar).
+   3. Toque em **Criar link público** (ou Copiar link).
+   4. Cole o link aqui.
+   Antes, confira se a conversa não tem dados de clientes (nome, CPF, CNPJ, valores): quem tiver o link vê a conversa inteira. Os anexos não vão junto."
+   Se o problema aconteceu nesta mesma conversa, diga isso e peça o link desta. O Claude não consegue criar o link sozinho, então quem toca é a aluna. No Cowork não existe link de compartilhamento: nesse caso, diga que ela pode mandar um print ou um áudio no WhatsApp. Se ela colar um link `https://claude.ai/share/...`, ponha no campo "Conversa". Se preferir não mandar (por exemplo, por ter dados de clientes), siga com "não enviado" sem insistir.
 7. **Mostre o relato para a aluna** e pergunte: "Posso deixar assim? Quer mudar algo?" Ajuste se ela pedir.
 8. **Entregue o envio** conforme [references/canal.md](references/canal.md): o link que abre o WhatsApp com o texto pronto e, logo abaixo, o mesmo texto em bloco para copiar, caso o link não abra.
 9. **Diga o que ela pode acrescentar no WhatsApp**, se quiser: um áudio contando com as palavras dela.
