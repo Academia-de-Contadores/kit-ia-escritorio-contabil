@@ -1,6 +1,6 @@
 ---
 name: ac-calculadora-honorarios
-description: Calculadora de Honorários da Academia. Use quando a contadora pedir a calculadora de honorários ou quiser calcular, revisar ou defender o preço de honorários do escritório, por exemplo "quanto cobro desse cliente", "meu honorário está baixo?", "monta a proposta", "como reajustar a carteira", "quanto cobrar de IRPF", "cliente achou caro" ou "quanto cobrar por funcionário". Calcula pelo custo real do escritório com o método das aulas de precificação da Day (planilha V2.0), compara com as referências ensinadas e devolve um feedback com número, conta aberta e o que mudar. Não inventa preço de mercado.
+description: "Calculadora de Honorários da Academia. Use quando a contadora pedir a calculadora de honorários ou quiser calcular, revisar ou defender o preço de honorários do escritório, por exemplo \"quanto cobro desse cliente\", \"meu honorário está baixo?\", \"precifica a proposta\", \"tabela de preços\", \"reajuste anual\", \"como reajustar a carteira\", \"quanto cobrar de IRPF\", \"cliente achou caro\" ou \"quanto cobrar por funcionário\". Calcula pelo custo real do escritório com o método das aulas de precificação da Day (planilha V2.0), compara com as referências ensinadas e devolve um feedback com número, conta aberta e o que mudar. Não inventa preço de mercado."
 ---
 
 # Calculadora de Honorários (método Day) (acesso pela Academia)

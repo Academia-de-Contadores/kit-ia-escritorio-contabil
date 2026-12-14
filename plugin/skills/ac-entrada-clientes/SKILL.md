@@ -1,6 +1,6 @@
 ---
 name: ac-entrada-clientes
-description: Use when escritórios contábeis precisam organizar a entrada de um cliente novo ou uma transferência de contabilidade, mapeando documentos, acessos, certificados, procurações, ERP/emissor, parametrização inicial, pendências, riscos e handoffs para Fiscal, DP, Contábil, Societário e gestão.
+description: "Use quando entrar um cliente novo no escritório (fechei um cliente) ou houver troca ou migração de contabilidade: lista de documentos, acessos, certificado, procurações, sistema e emissor, parametrização inicial, pendências, riscos e passagem para Fiscal, DP, Contábil, Societário e gestão."
 ---
 
 # Entrada de Clientes (acesso pela Academia)

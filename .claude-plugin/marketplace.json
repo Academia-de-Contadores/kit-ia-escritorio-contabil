@@ -8,7 +8,7 @@
     {
       "name": "kit-ia-escritorio-contabil",
       "source": "./plugin",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "description": "Skills de rotina do escritório contábil (fiscal, DP, contábil, societário, IRPF, Reforma e gestão). Exige login de aluna ativa no conector da Academia."
     }
   ]

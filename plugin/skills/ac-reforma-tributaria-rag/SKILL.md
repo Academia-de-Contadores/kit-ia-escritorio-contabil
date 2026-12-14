@@ -1,6 +1,6 @@
 ---
 name: ac-reforma-tributaria-rag
-description: Consulte o corpus Day para apoiar contadores em dúvidas sobre Reforma Tributária do Consumo, IBS, CBS, Imposto Seletivo, DFe, ERP, créditos, regimes, projeções e respostas a clientes, com fontes rastreáveis e tratamento de lacunas.
+description: "Use quando a contadora tiver dúvida técnica sobre a Reforma Tributária do Consumo (IBS, CBS, Imposto Seletivo, split payment, notas e XML, cClassTrib, ERP, créditos, regimes, Simples, alíquotas e prazos de 2026 e 2027, projeções ou resposta a cliente): consulta o corpus da Day com fontes e lacunas."
 ---
 
 # Reforma Tributária Day — Consulta RAG (acesso pela Academia)

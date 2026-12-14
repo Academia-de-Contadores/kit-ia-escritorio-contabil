@@ -1,6 +1,6 @@
 ---
 name: ac-coleta-documentos
-description: Use quando a contadora pedir para saber, por cliente e competência, o que chegou, o que falta e o pedido pronto para mandar ao cliente, organizando os arquivos na pasta do escritório.
+description: "Use quando a contadora pedir para saber, por cliente e competência, o que chegou, o que falta (cliente não mandou, extrato que falta) e o pedido pronto para cobrar os documentos do cliente, organizando os arquivos na pasta do escritório."
 ---
 
 # Coleta de documentos por cliente e competência (acesso pela Academia)

@@ -1,6 +1,6 @@
 ---
 name: ac-irpf
-description: Use na temporada do IRPF quando um POP pedir comunicado, lista de documentos, análise contra malha, DARF de quota ou cópia da declaração de um cliente pessoa física.
+description: "Use quando a contadora pedir algo de imposto de renda pessoa física (IRPF) de um cliente: comunicado da temporada, lista de documentos, carnê-leão, restituição, análise contra malha, DARF de quota ou cópia da declaração."
 ---
 
 # IRPF do escritório (executora) (acesso pela Academia)

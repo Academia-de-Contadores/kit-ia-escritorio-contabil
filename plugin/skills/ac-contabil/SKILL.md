@@ -1,6 +1,6 @@
 ---
 name: ac-contabil
-description: Use quando a contadora pedir para seguir uma rotina do departamento Contábil do escritório (fechamento contábil, lançamentos no Domínio, ECD, integração da folha), a partir dos POPs da Day.
+description: "Use quando a contadora pedir uma rotina do departamento Contábil de um cliente: fechamento contábil, balancete, balanço, DRE, plano de contas, lançamentos no Domínio, ECD ou integração da folha, a partir dos POPs da Day."
 ---
 
 # Contábil (acesso pela Academia)

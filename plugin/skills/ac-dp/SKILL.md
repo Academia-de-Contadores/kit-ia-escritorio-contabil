@@ -1,6 +1,6 @@
 ---
 name: ac-dp
-description: Use when contadores precisam organizar rotinas brasileiras de Departamento Pessoal, incluindo admissão, folha, ponto, benefícios, férias, afastamentos, rescisão, eSocial, SST, pró-labore, FGTS Digital ou DET.
+description: "Use quando a contadora pedir algo de Departamento Pessoal de um cliente: admissão, folha de pagamento, holerite, ponto, benefícios, férias, 13º salário, afastamentos, rescisão, demissão, eSocial, SST, pró-labore, FGTS Digital ou DET, seguindo os POPs de DP da Day."
 ---
 
 # Departamento Pessoal (acesso pela Academia)

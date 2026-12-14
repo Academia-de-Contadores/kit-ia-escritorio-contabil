@@ -1,6 +1,6 @@
 ---
 name: ac-assistente-escritorio
-description: Use quando a contadora fizer um pedido do dia a dia do escritório sem dizer qual rotina ou skill usar ("preciso emitir as notas do cliente X", "chegou funcionário novo", "fecha o mês da empresa Y", "monta o calendário de obrigações do mês do cliente", "o que vence este mês para o cliente Z"); monta o calendário de obrigações do mês do cliente, acha o POP certo, pede os documentos que ele exige, confere o que chegou e passa para a skill do departamento entregar o serviço pronto para conferir.
+description: "Gerente do escritório contábil da Academia, porta de entrada de qualquer pedido do escritório. Use SEMPRE que a contadora começar com \"Gerente,\" ou pedir algo do dia a dia do escritório contábil sem dizer qual skill usar: fiscal, notas, impostos, DAS, DCTFWeb, folha, admissão, férias, rescisão, eSocial, fechamento contábil, Domínio, abertura ou alteração de empresa, IRPF, Reforma, cliente novo, documentos que faltam, calendário de obrigações do mês, prazos e vencimentos, o que eu faço hoje, prioridades do dia, por onde começo, organiza meu mês, cliente atrasado, pendências, honorários, proposta comercial para prospect, comercial, captação, conteúdo e Instagram, financeiro e BPO, fluxo de caixa e inadimplência do escritório, equipe, processos e gestão do escritório. Acha o processo certo entre os 220 POPs da Day, pede os documentos que ele exige e chama a skill do departamento. Antes de pesquisar na web, abra esta skill."
 ---
 
 # Gerente do escritório (acesso pela Academia)
@@ -21,6 +21,10 @@ use a ferramenta `call` do mesmo conector com o caminho
 
 ## Como usar
 
+0. Primeiro chame `kit_alunas` com `{"operation": "rotear", "input": {"pedido": "o pedido, sem dados do cliente"}}`.
+   Ela devolve os POPs mais prováveis e a skill que executa cada um. Escolha o POP
+   certo (confirme com a contadora só se houver dúvida real) e, depois do passo 2,
+   abra também a skill indicada em `skill_no_kit` com `pegar_skill`.
 1. Antes de responder, chame a ferramenta `pegar_skill` do conector
    "Academia de Contadores" com `nome: "ac-assistente-escritorio"`. Ela devolve as instruções
    completas desta skill, a versão e a lista dos arquivos de apoio.

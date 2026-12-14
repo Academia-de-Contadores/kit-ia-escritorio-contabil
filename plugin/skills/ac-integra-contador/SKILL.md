@@ -1,6 +1,6 @@
 ---
 name: ac-integra-contador
-description: "Use quando um POP pedir PGDAS-D, DAS, DAS-MEI, DCTFWeb, parcelamentos do Simples e do MEI ou DARF: prepara a lista para a contadora transmitir e, quando houver contrato do Integra Contador (Serpro), monta a chamada da API oficial."
+description: "Use quando a contadora precisar de PGDAS-D, DAS, DAS-MEI, DCTFWeb, parcelamentos do Simples e do MEI ou DARF, inclusive guia vencida, DAS atrasado ou divergência na DCTFWeb: prepara a lista para a contadora transmitir e, quando houver contrato do Integra Contador (Serpro), monta a chamada da API oficial."
 ---
 
 # Executora do Integra Contador (Serpro e sistemas da RFB) (acesso pela Academia)

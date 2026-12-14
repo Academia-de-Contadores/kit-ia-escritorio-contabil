@@ -1,6 +1,6 @@
 ---
 name: ac-concierge-combo-reforma-sem-surto
-description: Concierge do Combo da Reforma Sem Surto. Use when contadores precisam orientar clientes sobre a Reforma Tributária do Consumo brasileira, incluindo IBS, CBS, IS, DFe/XML/ERP, créditos, classificação fiscal, regimes e comunicação prática.
+description: "Concierge do Combo da Reforma Sem Surto. Use quando a contadora quiser orientar ou comunicar clientes sobre a Reforma Tributária do Consumo de forma prática: IBS, CBS, IS, notas e XML, sistemas, créditos, classificação, regimes e textos para o cliente."
 ---
 
 # Concierge do Combo da Reforma Sem Surto (acesso pela Academia)

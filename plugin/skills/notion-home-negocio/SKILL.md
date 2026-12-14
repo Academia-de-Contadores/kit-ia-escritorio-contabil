@@ -1,6 +1,6 @@
 ---
 name: notion-home-negocio
-description: Operar e gerir o Notion de um escritório contábil baseado no template Home do Negócio 2.0. Use para reconhecer a cópia e salvar o perfil dela, cadastrar cliente novo e onboarding, registrar dados de DP/Fiscal/Contábil/Legalização, criar e atualizar tarefas, guardar notas e atas, responder "onde preciso agir hoje", conferir entregas do time, revisar a semana e retomar em chat novo. Não executa serviços contábeis, transmissões, pagamentos nem envia mensagens.
+description: "Operar e gerir o Notion de um escritório contábil baseado no template Home do Negócio 2.0. Use só quando a contadora citar o Notion, o Home do Negócio ou o painel dela, para reconhecer a cópia e salvar o perfil dela, cadastrar cliente novo e onboarding, registrar dados de DP/Fiscal/Contábil/Legalização, criar e atualizar tarefas, guardar notas e atas, responder o que está pendente no painel do Notion, conferir entregas do time, revisar a semana e retomar em chat novo. Não executa serviços contábeis, transmissões, pagamentos nem envia mensagens."
 ---
 
 # Operar e gerir o Home do Negócio 2.0 (acesso pela Academia)

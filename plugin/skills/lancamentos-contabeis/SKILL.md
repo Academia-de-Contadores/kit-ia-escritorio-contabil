@@ -1,6 +1,6 @@
 ---
 name: lancamentos-contabeis
-description: Use when conciliating Brazilian bank statements, normalizing PDF or tabular transactions, suggesting accounts from a supplied chart of accounts, producing an auditable XLSX, or generating and validating an OFX for import into Domínio Contábil.
+description: "Use quando a contadora pedir para conciliar extrato bancário, organizar lançamentos de PDF ou planilha, sugerir contas a partir do plano de contas do cliente, gerar planilha auditável ou gerar e validar um OFX para importar no Domínio."
 ---
 
 # Lançamentos Contábeis (acesso pela Academia)

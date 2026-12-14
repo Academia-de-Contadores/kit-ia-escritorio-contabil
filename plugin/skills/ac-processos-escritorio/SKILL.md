@@ -1,6 +1,6 @@
 ---
 name: ac-processos-escritorio
-description: Use when escritórios contábeis precisam transformar uma rotina real em processo executável, checklist, RACI, handoff ou plano de teste revisável.
+description: "Use quando a contadora quiser transformar uma rotina do escritório em processo escrito: POP, checklist, responsáveis, passagem entre setores ou plano de teste, manual da equipe, padronizar ou delegar uma tarefa, ou organizar como a equipe executa uma rotina."
 ---
 
 # Processos do Escritório (acesso pela Academia)

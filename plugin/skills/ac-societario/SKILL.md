@@ -1,6 +1,6 @@
 ---
 name: ac-societario
-description: Use when contadores precisam organizar abertura, alteração, baixa, viabilidade, documentos, minutas societárias revisáveis, registros empresariais ou comunicação com clientes no contexto brasileiro.
+description: "Use quando a contadora pedir algo de legalização e societário: abrir, alterar, baixar ou encerrar empresa, sócio entrando ou saindo, viabilidade, contrato social, alteração contratual, filial, CNAE, Junta Comercial, documentos e minutas revisáveis, ou como explicar isso ao cliente."
 ---
 
 # Societário (acesso pela Academia)

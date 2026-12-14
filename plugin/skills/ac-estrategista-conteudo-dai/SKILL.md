@@ -1,6 +1,6 @@
 ---
 name: ac-estrategista-conteudo-dai
-description: Use when contadores e escritórios contábeis precisam criar ou revisar conteúdo, hooks, carrosséis, Reels, anúncios, sequências, CTAs ou claims sobre rotina contábil, Reforma, IA, processos, gestão ou o Desafio Contadora CEO com IA.
+description: "Use quando a contadora quiser criar ou revisar conteúdo e marketing do escritório: post, carrossel, Reels, stories, anúncio, legenda, gancho, sequência, CTA ou ideia de pauta sobre rotina contábil, Reforma, IA, processos, gestão ou o Desafio Contadora CEO com IA."
 ---
 
 # Estrategista de Conteúdo D.A.I. (acesso pela Academia)
