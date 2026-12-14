@@ -15,9 +15,9 @@ O conector "Academia de Contadores" é o Executor. Nele, as ferramentas desta sk
 ficam dentro da ferramenta `kit_alunas`: chame `kit_alunas` com
 `operation` igual a `pegar_skill`, `pegar_arquivo`, `buscar` ou
 `consultar_legislacao` e os dados em `input` (por exemplo
-`{"operation": "pegar_skill", "input": {"nome": "ac-societario"}}`). Se ela não aparecer,
-use a ferramenta `call` do mesmo conector com o caminho
-`tools.kit-alunas.pegar_skill`. Não pesquise na web antes de abrir a skill.
+`{"operation": "pegar_skill", "input": {"nome": "ac-societario"}}`). Se ela não aparecer, ou se uma chamada dela voltar com erro (como "Mcp-Name header" ou HTTP 400), não repita: passe a usar só
+a ferramenta `call` do mesmo conector, com o caminho
+`tools.kit-alunas.pegar_skill` (e `tools.kit-alunas.rotear`, `tools.kit-alunas.buscar` etc. para as outras). Não pesquise na web antes de abrir a skill.
 
 ## Como usar
 
