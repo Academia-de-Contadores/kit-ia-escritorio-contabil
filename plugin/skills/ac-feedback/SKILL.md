@@ -5,6 +5,8 @@ description: Use quando a aluna quiser mandar feedback para a Academia sobre o k
 
 # Feedback para a Academia
 
+> liberação inicial beta, liberado pela AC em 14/12/2026.
+
 ## Resultado
 
 Um relato curto e padronizado do que aconteceu nesta conversa, sem nenhum dado de cliente, que a aluna envia pelo WhatsApp da Academia com um toque. Quem envia é sempre ela. Esta skill não envia nada, não acessa o WhatsApp e não abre chamado em lugar nenhum.

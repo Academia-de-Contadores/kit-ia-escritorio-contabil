@@ -3,7 +3,7 @@ name: notion-home-negocio
 description: "Operar e gerir o Notion de um escritório contábil baseado no template Home do Negócio 2.0. Use só quando a contadora citar o Notion, o Home do Negócio ou o painel dela, para reconhecer a cópia e salvar o perfil dela, cadastrar cliente novo e onboarding, registrar dados de DP/Fiscal/Contábil/Legalização, criar e atualizar tarefas, guardar notas e atas, responder o que está pendente no painel do Notion, conferir entregas do time, revisar a semana e retomar em chat novo. Não executa serviços contábeis, transmissões, pagamentos nem envia mensagens."
 ---
 
-# Operar e gerir o Home do Negócio 2.0 (acesso pela Academia)
+# Operar e gerir o Notion Método CEO 2.0 (acesso pela Academia)
 
 Esta skill não traz o método dentro dela. O conteúdo completo, sempre na versão
 mais nova, fica no servidor da Academia de Contadores e só abre para alunas com
@@ -39,18 +39,31 @@ use a ferramenta `call` do mesmo conector com o caminho
    mesmo caminho na sua área de trabalho e rode ali.
 5. Não envie nome, CPF, CNPJ ou dados de clientes nas chamadas: descreva o caso
    sem identificar ninguém.
+6. Se a contadora disser que a resposta está errada, que deu erro ou que algo
+   não funcionou, ofereça montar o feedback com a skill `ac-feedback`: ela
+   prepara a mensagem `#FEEDBACK-IA` para a aluna enviar à Day IA no WhatsApp,
+   e a equipe registra e corrige.
 
-## Sem acesso
+## Primeiro acesso ou sem acesso
 
-Se o conector "Academia de Contadores" não estiver instalado, pedir login ou
-responder que o acesso não está ativo (erro de permissão ou de login):
+Se o conector "Academia de Contadores" não aparecer, pedir login ou responder
+que o acesso não está ativo (erro de permissão ou de login):
 
 - Não responda a parte técnica de memória nem improvise o método.
-- Diga, com calma: "O conteúdo desta skill fica no servidor da Academia de
-  Contadores e o seu acesso não está ativo agora. Para continuar, confira se
-  o conector da Academia está ligado em Configurações, Conectores, e se a sua
-  mentoria ou o seu Método está ativo. Em caso de dúvida, fale com o suporte
-  da Academia."
+- Explique, com calma, que falta conectar o conector da Academia, que é ele que
+  libera todas as skills do kit, e guie a aluna:
+  1. No Claude, abra Configurações, Conectores e clique em Conectar no
+     "Academia de Contadores". Se ele não estiver na lista, adicione um conector
+     personalizado com o nome "Academia de Contadores" e o endereço
+     `https://executor.alltius.dev/mcp`. No Claude Code e no Codex, siga o manual.
+  2. Na tela de login, entre com o mesmo e-mail que ela usa na Academia (o do
+     convite de acesso).
+  3. Abra uma conversa nova e repita o pedido.
+- Manual de instalação e uso:
+  https://github.com/Academia-de-Contadores/kit-ia-escritorio-contabil/blob/main/docs/manual-kit-ia.pdf
+- Se o login não aceitar o e-mail, se o conector não aparecer ou se a mentoria
+  ou o Método não estiver ativo, oriente a falar com o suporte da Academia pelo
+  WhatsApp da Day IA: https://wa.me/5541936186042
 - Você pode ajudar só a organizar a pergunta para quando o acesso voltar.
 
 Se o erro for só de nome de skill ou de caminho de arquivo, isso não é falta de

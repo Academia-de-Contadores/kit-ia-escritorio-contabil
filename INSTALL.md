@@ -4,6 +4,8 @@ O kit é para alunas ativas da Academia. As skills são curtas: a cada uso elas 
 
 Link do kit: https://github.com/Academia-de-Contadores/kit-ia-escritorio-contabil
 
+Manual completo, com prints: [docs/manual-kit-ia.pdf](https://github.com/Academia-de-Contadores/kit-ia-escritorio-contabil/blob/main/docs/manual-kit-ia.pdf)
+
 ## Claude (app, Cowork e Claude Code)
 
 Instale pelo app, para valer em todos os lugares da sua conta (chat, Cowork e Claude Code).
@@ -11,7 +13,7 @@ Instale pelo app, para valer em todos os lugares da sua conta (chat, Cowork e Cl
 1. Abra **Personalizar** e depois **Plugins**.
 2. Clique em **Adicionar marketplace** e cole o link do kit acima.
 3. Na lista que aparece, clique em **Instalar** no plugin `kit-ia-escritorio-contabil`.
-4. Quando o Claude pedir, clique em **Conectar** no conector da Academia e entre com o seu login de aluna.
+4. **Primeiro acesso:** em **Configurações, Conectores**, clique em **Conectar** no conector "Academia de Contadores" e entre com o mesmo e-mail que você usa na Academia (o do convite de acesso). É esse conector que libera todas as skills. Se ele não aparecer na lista, adicione um conector personalizado com o nome "Academia de Contadores" e o endereço `https://executor.alltius.dev/mcp`.
 5. Abra uma conversa nova e peça, por exemplo: "use a skill ac-fiscal para me dizer o que conferir numa nota de serviço".
 
 Precisa de plano pago e da opção de execução de código ligada em Configurações.
@@ -45,4 +47,8 @@ O conteúdo das skills vem do servidor, então chega atualizado sem reinstalar. 
 
 ## Acesso
 
-O acesso acompanha a sua matrícula. Se o conector disser que você não tem acesso, fale com o suporte da Academia.
+O acesso acompanha a sua matrícula. Se o login não aceitar o seu e-mail, se o conector não aparecer ou se ele disser que você não tem acesso, fale com o suporte da Academia pela Day IA no WhatsApp: https://wa.me/5541936186042
+
+## Feedback
+
+Se uma skill errar ou não funcionar, peça "Gerente, quero mandar um feedback". A skill `ac-feedback` monta a mensagem `#FEEDBACK-IA` com o que você pediu, o que aconteceu e o que esperava. Você envia para a Day IA no WhatsApp e a equipe registra e corrige.

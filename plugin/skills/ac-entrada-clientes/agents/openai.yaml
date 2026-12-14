@@ -1,5 +1,5 @@
 interface:
-  display_name: "Entrada de Clientes"
+  display_name: "Entrada e experiência do cliente"
 dependencies:
   tools:
     - type: "mcp"

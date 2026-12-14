@@ -1,5 +1,5 @@
 interface:
-  display_name: "Operar e gerir o Home do Negócio 2.0"
+  display_name: "Operar e gerir o Notion Método CEO 2.0"
 dependencies:
   tools:
     - type: "mcp"

@@ -1,6 +1,6 @@
 ---
 name: ac-assistente-escritorio
-description: "Gerente do escritório contábil da Academia, porta de entrada de qualquer pedido do escritório. Use SEMPRE que a contadora começar com \"Gerente,\" ou pedir algo do dia a dia do escritório contábil sem dizer qual skill usar: fiscal, notas, impostos, DAS, DCTFWeb, folha, admissão, férias, rescisão, eSocial, fechamento contábil, Domínio, abertura ou alteração de empresa, IRPF, Reforma, cliente novo, documentos que faltam, calendário de obrigações do mês, prazos e vencimentos, o que eu faço hoje, prioridades do dia, por onde começo, organiza meu mês, cliente atrasado, pendências, honorários, proposta comercial para prospect, comercial, captação, conteúdo e Instagram, financeiro e BPO, fluxo de caixa e inadimplência do escritório, equipe, processos e gestão do escritório. Acha o processo certo entre os 220 POPs da Day, pede os documentos que ele exige e chama a skill do departamento. Antes de pesquisar na web, abra esta skill."
+description: "Gerente do escritório contábil da Academia, porta de entrada de qualquer pedido do escritório. Use SEMPRE que a contadora começar com \"Gerente,\" ou pedir algo do dia a dia do escritório contábil sem dizer qual skill usar: fiscal, notas, impostos, DAS, DCTFWeb, folha, admissão, férias, rescisão, eSocial, fechamento contábil, Domínio, abertura ou alteração de empresa, IRPF, Reforma, cliente novo, documentos que faltam, calendário de obrigações do mês, prazos e vencimentos, o que eu faço hoje, prioridades do dia, por onde começo, organiza meu mês, cliente atrasado, pendências, honorários, proposta comercial para prospect, comercial, captação, conteúdo e Instagram, financeiro e BPO, fluxo de caixa e inadimplência do escritório, equipe, processos e gestão do escritório, como fazer algo no Domínio, Onvio, Alterdata, Gclick ou outro sistema. Acha o processo certo entre os 221 POPs da Day, pede os documentos que ele exige e chama a skill do departamento. Antes de pesquisar na web, abra esta skill."
 ---
 
 # Gerente do escritório (acesso pela Academia)
@@ -43,18 +43,31 @@ use a ferramenta `call` do mesmo conector com o caminho
    mesmo caminho na sua área de trabalho e rode ali.
 5. Não envie nome, CPF, CNPJ ou dados de clientes nas chamadas: descreva o caso
    sem identificar ninguém.
+6. Se a contadora disser que a resposta está errada, que deu erro ou que algo
+   não funcionou, ofereça montar o feedback com a skill `ac-feedback`: ela
+   prepara a mensagem `#FEEDBACK-IA` para a aluna enviar à Day IA no WhatsApp,
+   e a equipe registra e corrige.
 
-## Sem acesso
+## Primeiro acesso ou sem acesso
 
-Se o conector "Academia de Contadores" não estiver instalado, pedir login ou
-responder que o acesso não está ativo (erro de permissão ou de login):
+Se o conector "Academia de Contadores" não aparecer, pedir login ou responder
+que o acesso não está ativo (erro de permissão ou de login):
 
 - Não responda a parte técnica de memória nem improvise o método.
-- Diga, com calma: "O conteúdo desta skill fica no servidor da Academia de
-  Contadores e o seu acesso não está ativo agora. Para continuar, confira se
-  o conector da Academia está ligado em Configurações, Conectores, e se a sua
-  mentoria ou o seu Método está ativo. Em caso de dúvida, fale com o suporte
-  da Academia."
+- Explique, com calma, que falta conectar o conector da Academia, que é ele que
+  libera todas as skills do kit, e guie a aluna:
+  1. No Claude, abra Configurações, Conectores e clique em Conectar no
+     "Academia de Contadores". Se ele não estiver na lista, adicione um conector
+     personalizado com o nome "Academia de Contadores" e o endereço
+     `https://executor.alltius.dev/mcp`. No Claude Code e no Codex, siga o manual.
+  2. Na tela de login, entre com o mesmo e-mail que ela usa na Academia (o do
+     convite de acesso).
+  3. Abra uma conversa nova e repita o pedido.
+- Manual de instalação e uso:
+  https://github.com/Academia-de-Contadores/kit-ia-escritorio-contabil/blob/main/docs/manual-kit-ia.pdf
+- Se o login não aceitar o e-mail, se o conector não aparecer ou se a mentoria
+  ou o Método não estiver ativo, oriente a falar com o suporte da Academia pelo
+  WhatsApp da Day IA: https://wa.me/5541936186042
 - Você pode ajudar só a organizar a pergunta para quando o acesso voltar.
 
 Se o erro for só de nome de skill ou de caminho de arquivo, isso não é falta de
