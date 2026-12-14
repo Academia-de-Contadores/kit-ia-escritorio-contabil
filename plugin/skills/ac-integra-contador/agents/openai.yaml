@@ -1,0 +1,9 @@
+interface:
+  display_name: "Executora do Integra Contador (Serpro e sistemas da RFB)"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "academia-de-contadores"
+      description: "Conector da Academia de Contadores (login da aluna; conteúdo só para acesso ativo)"
+      transport: "streamable_http"
+      url: "https://executor.alltius.dev/mcp"

@@ -1,0 +1,15 @@
+{
+  "name": "academia-de-contadores",
+  "owner": {
+    "name": "Academia de Contadores"
+  },
+  "description": "Kit de IA da Academia de Contadores para escritórios contábeis.",
+  "plugins": [
+    {
+      "name": "kit-ia-escritorio-contabil",
+      "source": "./plugin",
+      "version": "0.2.0",
+      "description": "Skills de rotina do escritório contábil (fiscal, DP, contábil, societário, IRPF, Reforma e gestão). Exige login de aluna ativa no conector da Academia."
+    }
+  ]
+}

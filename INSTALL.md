@@ -1,0 +1,48 @@
+# Instalar o Kit de IA da Academia de Contadores
+
+O kit é para alunas ativas da Academia. As skills são curtas: a cada uso elas buscam o conteúdo atualizado no conector da Academia, que pede o seu login. Sem login de aluna ativa, as skills não funcionam.
+
+Link do kit: https://github.com/Academia-de-Contadores/kit-ia-escritorio-contabil
+
+## Claude (app, Cowork e Claude Code)
+
+Instale pelo app, para valer em todos os lugares da sua conta (chat, Cowork e Claude Code).
+
+1. Abra **Personalizar** e depois **Plugins**.
+2. Clique em **Adicionar marketplace** e cole o link do kit acima.
+3. Na lista que aparece, clique em **Instalar** no plugin `kit-ia-escritorio-contabil`.
+4. Quando o Claude pedir, clique em **Conectar** no conector da Academia e entre com o seu login de aluna.
+5. Abra uma conversa nova e peça, por exemplo: "use a skill ac-fiscal para me dizer o que conferir numa nota de serviço".
+
+Precisa de plano pago e da opção de execução de código ligada em Configurações.
+
+Só no Claude Code (terminal), se preferir por comando:
+
+```
+/plugin marketplace add Academia-de-Contadores/kit-ia-escritorio-contabil
+/plugin install kit-ia-escritorio-contabil@academia-de-contadores
+```
+
+Instalado assim, ele fica só naquele computador e não aparece no Cowork.
+
+## Codex (CLI, app ou IDE)
+
+Copie e cole no Codex:
+
+```
+Instale o Kit de IA da Academia de Contadores:
+1. Clone https://github.com/Academia-de-Contadores/kit-ia-escritorio-contabil numa pasta temporária.
+2. Rode: python3 instalar_codex.py --pasta plugin  (dentro da pasta clonada)
+3. Se ele avisar que já existe skill com o mesmo nome e conteúdo diferente, pare e me pergunte antes de usar --substituir.
+4. No fim, me diga para rodar: codex mcp login academia-de-contadores
+```
+
+Depois rode `codex mcp login academia-de-contadores`, entre com o seu login de aluna e abra uma conversa nova.
+
+## Atualizar
+
+O conteúdo das skills vem do servidor, então chega atualizado sem reinstalar. Quando houver plugin novo, o Claude mostra a atualização na lista de plugins. No Codex, rode o mesmo prompt de novo.
+
+## Acesso
+
+O acesso acompanha a sua matrícula. Se o conector disser que você não tem acesso, fale com o suporte da Academia.

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "academia-de-contadores": {
+      "type": "http",
+      "url": "https://executor.alltius.dev/mcp"
+    }
+  }
+}

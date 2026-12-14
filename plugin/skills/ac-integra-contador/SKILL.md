@@ -1,0 +1,47 @@
+---
+name: ac-integra-contador
+description: "Use quando um POP pedir PGDAS-D, DAS, DAS-MEI, DCTFWeb, parcelamentos do Simples e do MEI ou DARF: prepara a lista para a contadora transmitir e, quando houver contrato do Integra Contador (Serpro), monta a chamada da API oficial."
+---
+
+# Executora do Integra Contador (Serpro e sistemas da RFB) (acesso pela Academia)
+
+Esta skill não traz o método dentro dela. O conteúdo completo, sempre na versão
+mais nova, fica no servidor da Academia de Contadores e só abre para alunas com
+acesso ativo.
+
+## Como usar
+
+1. Antes de responder, chame a ferramenta `pegar_skill` do conector
+   "Academia de Contadores" com `nome: "ac-integra-contador"`. Ela devolve as instruções
+   completas desta skill, a versão e a lista dos arquivos de apoio.
+2. Siga essas instruções como se estivessem escritas aqui, inclusive os limites
+   e as perguntas mínimas que elas pedem.
+3. Quando as instruções apontarem um arquivo de apoio (por exemplo
+   `references/...`, um modelo ou um script), peça esse arquivo com
+   `pegar_arquivo` (skill e caminho). Arquivos grandes vêm em partes.
+   Para achar um assunto em tabela, lei, POP ou modelo, use a ferramenta
+   `buscar` do mesmo conector com a pergunta e `area: "fiscal"`.
+   Cite o que voltar (arquivo). Não invente o que não voltou. Se a busca
+   avisar que veio da "busca por palavras", trate o resultado como pista e
+   confira no arquivo com `pegar_arquivo`.
+4. Se as instruções pedirem para rodar um script (por exemplo
+   `python3 scripts/...`), pegue o script com `pegar_arquivo`, salve com o
+   mesmo caminho na sua área de trabalho e rode ali.
+5. Não envie nome, CPF, CNPJ ou dados de clientes nas chamadas: descreva o caso
+   sem identificar ninguém.
+
+## Sem acesso
+
+Se o conector "Academia de Contadores" não estiver instalado, pedir login ou
+responder que o acesso não está ativo (erro de permissão ou de login):
+
+- Não responda a parte técnica de memória nem improvise o método.
+- Diga, com calma: "O conteúdo desta skill fica no servidor da Academia de
+  Contadores e o seu acesso não está ativo agora. Para continuar, confira se
+  o conector da Academia está ligado em Configurações, Conectores, e se a sua
+  mentoria ou o seu Método está ativo. Em caso de dúvida, fale com o suporte
+  da Academia."
+- Você pode ajudar só a organizar a pergunta para quando o acesso voltar.
+
+Se o erro for só de nome de skill ou de caminho de arquivo, isso não é falta de
+acesso: chame `pegar_skill` de novo e use um caminho da lista que ela devolve.
