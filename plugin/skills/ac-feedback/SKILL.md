@@ -26,9 +26,10 @@ Não use para dúvida contábil, suporte de acesso à área de membros, cobranç
 3. **Descubra o ambiente** pelo que estiver visível, sem interrogar a aluna: chat, Cowork ou Claude Code; Windows ou Mac; versão do kit (se não souber, escreva "não identificada"). Não invente.
 4. **Tire os dados de clientes** conforme [references/anonimizacao.md](references/anonimizacao.md). Na dúvida, tire.
 5. **Monte o relato** no formato de [references/modelo-relato.md](references/modelo-relato.md), com no máximo 900 caracteres. O relato começa sempre com `#FEEDBACK-IA`.
-6. **Mostre o relato para a aluna** e pergunte: "Posso deixar assim? Quer mudar algo?" Ajuste se ela pedir.
-7. **Entregue o envio** conforme [references/canal.md](references/canal.md): o link que abre o WhatsApp com o texto pronto e, logo abaixo, o mesmo texto em bloco para copiar, caso o link não abra.
-8. **Diga o que ela pode acrescentar no WhatsApp**, se quiser: um áudio contando com as palavras dela e o link de compartilhamento desta conversa. Avise que o link de compartilhamento mostra a conversa inteira, então só vale mandar se ela não tiver dados de clientes.
+6. **Ofereça o link da conversa (opcional)**, em uma mensagem: "Se quiser, mande também o link da conversa em que o problema aconteceu: ajuda muito a Academia a ver o que aconteceu. No app, abra essa conversa, toque em Compartilhar (no topo ou em ⋯), crie o link e cole aqui. Só faça isso se a conversa não tiver dados de clientes, porque quem tiver o link vê a conversa inteira (os anexos não vão junto)." No Cowork não existe link de compartilhamento: nesse caso não ofereça. Se ela colar um link `https://claude.ai/share/...`, ponha no campo "Conversa"; se não quiser, siga com "não enviado".
+7. **Mostre o relato para a aluna** e pergunte: "Posso deixar assim? Quer mudar algo?" Ajuste se ela pedir.
+8. **Entregue o envio** conforme [references/canal.md](references/canal.md): o link que abre o WhatsApp com o texto pronto e, logo abaixo, o mesmo texto em bloco para copiar, caso o link não abra.
+9. **Diga o que ela pode acrescentar no WhatsApp**, se quiser: um áudio contando com as palavras dela.
 
 ## Regras
 
