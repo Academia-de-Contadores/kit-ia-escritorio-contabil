@@ -1,6 +1,6 @@
 {
   "name": "kit-ia-escritorio-contabil",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Kit de IA da Academia de Contadores para alunas: 20 skills de rotina do escritório contábil que buscam o conteúdo atualizado no conector da Academia (login de aluna ativa), mais instalação e feedback.",
   "author": {
     "name": "Academia de Contadores"

@@ -1,6 +1,6 @@
 ---
 name: ac-assistente-escritorio
-description: Use quando a contadora fizer um pedido do dia a dia do escritório sem dizer qual rotina ou skill usar ("preciso emitir as notas do cliente X", "chegou funcionário novo", "fecha o mês da empresa Y"); acha o POP certo, pede os documentos que ele exige, confere o que chegou e passa para a skill do departamento entregar o serviço pronto para conferir.
+description: Use quando a contadora fizer um pedido do dia a dia do escritório sem dizer qual rotina ou skill usar ("preciso emitir as notas do cliente X", "chegou funcionário novo", "fecha o mês da empresa Y", "monta o calendário de obrigações do mês do cliente", "o que vence este mês para o cliente Z"); monta o calendário de obrigações do mês do cliente, acha o POP certo, pede os documentos que ele exige, confere o que chegou e passa para a skill do departamento entregar o serviço pronto para conferir.
 ---
 
 # Gerente do escritório (acesso pela Academia)
@@ -8,6 +8,16 @@ description: Use quando a contadora fizer um pedido do dia a dia do escritório 
 Esta skill não traz o método dentro dela. O conteúdo completo, sempre na versão
 mais nova, fica no servidor da Academia de Contadores e só abre para alunas com
 acesso ativo.
+
+## Como chamar o conector
+
+O conector "Academia de Contadores" é o Executor. Nele, as ferramentas desta skill
+ficam dentro da ferramenta `kit_alunas`: chame `kit_alunas` com
+`operation` igual a `pegar_skill`, `pegar_arquivo`, `buscar` ou
+`consultar_legislacao` e os dados em `input` (por exemplo
+`{"operation": "pegar_skill", "input": {"nome": "ac-assistente-escritorio"}}`). Se ela não aparecer,
+use a ferramenta `call` do mesmo conector com o caminho
+`tools.kit-alunas.pegar_skill`. Não pesquise na web antes de abrir a skill.
 
 ## Como usar
 

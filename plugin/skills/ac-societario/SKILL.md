@@ -9,6 +9,16 @@ Esta skill não traz o método dentro dela. O conteúdo completo, sempre na vers
 mais nova, fica no servidor da Academia de Contadores e só abre para alunas com
 acesso ativo.
 
+## Como chamar o conector
+
+O conector "Academia de Contadores" é o Executor. Nele, as ferramentas desta skill
+ficam dentro da ferramenta `kit_alunas`: chame `kit_alunas` com
+`operation` igual a `pegar_skill`, `pegar_arquivo`, `buscar` ou
+`consultar_legislacao` e os dados em `input` (por exemplo
+`{"operation": "pegar_skill", "input": {"nome": "ac-societario"}}`). Se ela não aparecer,
+use a ferramenta `call` do mesmo conector com o caminho
+`tools.kit-alunas.pegar_skill`. Não pesquise na web antes de abrir a skill.
+
 ## Como usar
 
 1. Antes de responder, chame a ferramenta `pegar_skill` do conector
