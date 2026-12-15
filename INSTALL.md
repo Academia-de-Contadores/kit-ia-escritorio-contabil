@@ -18,10 +18,14 @@ Instale pelo app, para valer em todos os lugares da sua conta (chat, Cowork e Cl
 
 Precisa de plano pago e da opção de execução de código ligada em Configurações.
 
-Para operar a tela de um programa, ative o Computer use no app do Claude para computador.
-Para sites, use o navegador integrado ou Claude in Chrome com acesso à aba e permissão
-para clicar. Faça o login por conta própria. No e-CAC, Portal de Serviços da Receita e
-PGFN, a Gerente prepara o roteiro e você faz todos os cliques.
+Para operar um programa, ative o Computer use no app do Claude para computador
+ou use a ferramenta de computador disponível no Codex. Para sites, use o
+navegador integrado, Claude in Chrome ou a ferramenta de navegador disponível.
+Com acesso autorizado, a Gerente pode navegar, preencher e conferir a prévia,
+inclusive no e-CAC, Portal de Serviços da Receita e PGFN. Faça o login e o clique
+final de cada ato você mesma, mesmo depois de aprovar a prévia. Senha,
+certificado, captcha e códigos ficam com você. Se houver bloqueio ou divergência,
+a Gerente para e pede sua orientação. Não tente contornar bloqueios.
 
 Só no Claude Code (terminal), se preferir por comando:
 

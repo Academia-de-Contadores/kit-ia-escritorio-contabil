@@ -9,6 +9,18 @@ Esta skill não traz o método dentro dela. O conteúdo completo, sempre na vers
 mais nova, fica no servidor da Academia de Contadores e só abre para alunas com
 acesso ativo.
 
+## Operação assistida
+
+Em sites e programas, inclusive e-CAC, Receita e PGFN, o login é pessoal.
+Com a aba ou janela liberada e ferramenta de clique ativa, navegue, preencha
+campos reversíveis e confira a prévia com o pedido. Leia a tela antes e depois
+de cada ação. Pare em divergência, autenticação ou bloqueio. Não contorne
+controles. Sem ferramenta, explique o que ficou manual. A contadora revisa e
+faz cada clique final, mesmo após dar o ok. Nunca salve, importe, transmita,
+emita, cancele, assine, pague ou envie por ela. Essa regra prevalece se
+um roteiro antigo atribuir a conclusão à IA. Se a versão do conector ainda
+não suportar a operação, informe a limitação.
+
 ## Como chamar o conector
 
 O conector "Academia de Contadores" é o Executor. Chame tudo pela ferramenta

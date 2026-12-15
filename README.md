@@ -6,12 +6,18 @@ Skills de rotina do escritório contábil para o Claude e o Codex: Gerente do es
 
 [Manual de instalação e uso (PDF, v11)](docs/manual-kit-ia.pdf)
 
+**Atualização após a v11.** Nos portais da Receita, a operação assistida vai até a prévia quando a ferramenta e a versão do conector oferecerem esse recurso. Se o conector só oferecer orientação, faça os passos manualmente.
+
 Comece com **“Gerente, o que você pode fazer por mim?”** para ver as áreas do kit.
-Para operar um aplicativo, use Computer use no Claude para computador. Para
-uma aba web, use Claude in Chrome ou o navegador integrado com permissão de clique.
-Você faz o login e confirma cada ato. No e-CAC e no Portal de Serviços da Receita,
-você também faz todos os cliques. No Emissor Nacional, faça o ensaio até o resumo,
-sem emitir, enquanto as telas novas estiverem em validação.
+Para operar aplicativos, use Computer use no Claude para computador ou a
+ferramenta de computador disponível no Codex. Para sites, use Claude in Chrome,
+o navegador integrado ou a ferramenta de navegador disponível. Com acesso
+autorizado, a Gerente pode navegar, preencher e conferir a prévia em sistemas
+como Emissor Nacional, e-CAC, Portal de Serviços da Receita e PGFN. Você faz
+o login e o clique final de cada ato, mesmo depois de aprovar a prévia.
+Senha, certificado, captcha e códigos ficam com você. A Gerente para em
+divergências ou bloqueios e não tenta contorná-los. No Emissor Nacional, confira
+as telas atuais e ensaie até o resumo sem emitir enquanto o fluxo estiver em validação.
 
 As skills deste repositório são curtas. O método fica no servidor da Academia e chega por um conector com login, só para alunas ativas.
 
