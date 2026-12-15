@@ -4,9 +4,9 @@ Skills de rotina do escritório contábil para o Claude e o Codex: Gerente do es
 
 **Plugin 0.3.5 · beta**
 
-[Manual de instalação e uso (PDF, v11)](docs/manual-kit-ia.pdf)
+[Manual de instalação e uso (PDF, v12)](docs/manual-kit-ia.pdf)
 
-**Atualização após a v11.** Nos portais da Receita, a operação assistida vai até a prévia quando a ferramenta e a versão do conector oferecerem esse recurso. Se o conector só oferecer orientação, faça os passos manualmente.
+**Portais da Receita.** A operação assistida vai até a prévia quando a ferramenta e a versão do conector oferecerem esse recurso. Se o conector só oferecer orientação, faça os passos manualmente.
 
 Comece com **“Gerente, o que você pode fazer por mim?”** para ver as áreas do kit.
 Para operar aplicativos, use Computer use no Claude para computador ou a
