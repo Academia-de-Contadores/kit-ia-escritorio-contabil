@@ -3,12 +3,12 @@
   "owner": {
     "name": "Academia de Contadores"
   },
-  "description": "Kit de IA da Academia de Contadores para escritórios contábeis.",
+  "description": "Kit de Skills do CEO Contábil com IA para escritórios contábeis.",
   "plugins": [
     {
       "name": "kit-ia-escritorio-contabil",
       "source": "./plugin",
-      "version": "0.3.4",
+      "version": "0.3.5",
       "description": "25 skills de rotina do escritório contábil (Gerente, fiscal, DP, contábil, societário, comercial, financeiro, gestão, marketing, softwares, Reforma, Notion). Exige login de aluna ativa no conector da Academia."
     }
   ]

@@ -52,12 +52,12 @@ que o acesso não está ativo (erro de permissão ou de login):
 - Não responda a parte técnica de memória nem improvise o método.
 - Explique, com calma, que falta conectar o conector da Academia, que é ele que
   libera todas as skills do kit, e guie a aluna:
-  1. No Claude, abra Configurações, Conectores e clique em Conectar no
-     "Academia de Contadores". Se ele não estiver na lista, adicione um conector
+  1. No Claude, abra a página do plugin e clique em Conectar no conector
+     `academia-de-contadores`. Se não aparecer, confira Configurações >
+     Conectores. Se também faltar ali, adicione um conector
      personalizado com o nome "Academia de Contadores" e o endereço
      `https://executor.alltius.dev/mcp`. No Claude Code e no Codex, siga o manual.
-  2. Na tela de login, entre com o mesmo e-mail que ela usa na Academia (o do
-     convite de acesso).
+  2. Na tela de login, entre com o mesmo e-mail que ela usa na Academia.
   3. Abra uma conversa nova e repita o pedido.
 - Manual de instalação e uso:
   https://github.com/Academia-de-Contadores/kit-ia-escritorio-contabil/blob/main/docs/manual-kit-ia.pdf

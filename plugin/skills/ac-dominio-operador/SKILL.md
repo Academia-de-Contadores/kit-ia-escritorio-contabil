@@ -1,9 +1,9 @@
 ---
 name: ac-dominio-operador
-description: "Use quando um POP pedir para levar dados ao Domínio: gera o arquivo de importação no leiaute do Domínio (XML, folha, lançamentos, parâmetros) para a contadora importar, sem operar a tela do sistema."
+description: "Use para operar a tela do Domínio ou Onvio, importar XML ou extrato, lançar entradas, preparar folha ou gerar relatórios. Confere prévia, aguarda o ok por ato e oferece o arquivo de importação quando houver leiaute."
 ---
 
-# Executora do Domínio por arquivo de importação (acesso pela Academia)
+# Executora do Domínio e do Onvio (acesso pela Academia)
 
 Esta skill não traz o método dentro dela. O conteúdo completo, sempre na versão
 mais nova, fica no servidor da Academia de Contadores e só abre para alunas com
@@ -52,12 +52,12 @@ que o acesso não está ativo (erro de permissão ou de login):
 - Não responda a parte técnica de memória nem improvise o método.
 - Explique, com calma, que falta conectar o conector da Academia, que é ele que
   libera todas as skills do kit, e guie a aluna:
-  1. No Claude, abra Configurações, Conectores e clique em Conectar no
-     "Academia de Contadores". Se ele não estiver na lista, adicione um conector
+  1. No Claude, abra a página do plugin e clique em Conectar no conector
+     `academia-de-contadores`. Se não aparecer, confira Configurações >
+     Conectores. Se também faltar ali, adicione um conector
      personalizado com o nome "Academia de Contadores" e o endereço
      `https://executor.alltius.dev/mcp`. No Claude Code e no Codex, siga o manual.
-  2. Na tela de login, entre com o mesmo e-mail que ela usa na Academia (o do
-     convite de acesso).
+  2. Na tela de login, entre com o mesmo e-mail que ela usa na Academia.
   3. Abra uma conversa nova e repita o pedido.
 - Manual de instalação e uso:
   https://github.com/Academia-de-Contadores/kit-ia-escritorio-contabil/blob/main/docs/manual-kit-ia.pdf

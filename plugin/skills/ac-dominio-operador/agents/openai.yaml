@@ -1,5 +1,5 @@
 interface:
-  display_name: "Executora do Domínio por arquivo de importação"
+  display_name: "Executora do Domínio e do Onvio"
 dependencies:
   tools:
     - type: "mcp"

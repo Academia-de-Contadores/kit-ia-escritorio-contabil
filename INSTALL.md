@@ -1,4 +1,4 @@
-# Instalar o Kit de IA da Academia de Contadores
+# Instalar o Kit de Skills do CEO Contábil com IA
 
 O kit é para alunas ativas da Academia. As skills são curtas: a cada uso elas buscam o conteúdo atualizado no conector da Academia, que pede o seu login. Sem login de aluna ativa, as skills não funcionam.
 
@@ -13,10 +13,15 @@ Instale pelo app, para valer em todos os lugares da sua conta (chat, Cowork e Cl
 1. Abra **Personalizar** e depois **Plugins**.
 2. Clique em **Adicionar marketplace** e cole o link do kit acima.
 3. Na lista que aparece, clique em **Instalar** no plugin `kit-ia-escritorio-contabil`.
-4. **Primeiro acesso:** em **Configurações, Conectores**, clique em **Conectar** no conector "Academia de Contadores" e entre com o mesmo e-mail que você usa na Academia (o do convite de acesso). É esse conector que libera todas as skills. Se ele não aparecer na lista, adicione um conector personalizado com o nome "Academia de Contadores" e o endereço `https://executor.alltius.dev/mcp`.
-5. Abra uma conversa nova e peça, por exemplo: "use a skill ac-fiscal para me dizer o que conferir numa nota de serviço".
+4. **Primeiro acesso:** na página do plugin, clique em **Conectar** no conector `academia-de-contadores` e entre com o mesmo e-mail que você usa na Academia. É esse conector que libera todas as skills. Se ele não aparecer, confira **Configurações > Conectores**. Se também faltar ali, adicione um conector personalizado com o nome "Academia de Contadores" e o endereço `https://executor.alltius.dev/mcp`.
+5. Abra uma conversa nova e pergunte **“Gerente, o que você pode fazer por mim?”**.
 
 Precisa de plano pago e da opção de execução de código ligada em Configurações.
+
+Para operar a tela de um programa, ative o Computer use no app do Claude para computador.
+Para sites, use o navegador integrado ou Claude in Chrome com acesso à aba e permissão
+para clicar. Faça o login por conta própria. No e-CAC, Portal de Serviços da Receita e
+PGFN, a Gerente prepara o roteiro e você faz todos os cliques.
 
 Só no Claude Code (terminal), se preferir por comando:
 
@@ -32,14 +37,16 @@ Instalado assim, ele fica só naquele computador e não aparece no Cowork.
 Copie e cole no Codex:
 
 ```
-Instale o Kit de IA da Academia de Contadores:
+Instale o Kit de Skills do CEO Contábil com IA:
 1. Clone https://github.com/Academia-de-Contadores/kit-ia-escritorio-contabil numa pasta temporária.
 2. Rode: python3 instalar_codex.py --pasta plugin  (dentro da pasta clonada)
 3. Se ele avisar que já existe skill com o mesmo nome e conteúdo diferente, pare e me pergunte antes de usar --substituir.
-4. No fim, me diga para rodar: codex mcp login academia-de-contadores
+4. Mostre o aviso e o link de login do Codex enquanto o comando aguarda.
 ```
 
-Depois rode `codex mcp login academia-de-contadores`, entre com o seu login de aluna e abra uma conversa nova.
+O instalador pode abrir o navegador e esperar. Entre com o e-mail que usa na Academia.
+Se a conexão foi cadastrada e o login ficou pendente, rode
+`codex mcp login academia-de-contadores`. Depois abra uma conversa nova.
 
 ## Atualizar
 
