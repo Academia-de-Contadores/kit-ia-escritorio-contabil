@@ -1,5 +1,5 @@
 interface:
-  display_name: "Softwares do escritório (consulta)"
+  display_name: "Softwares do escritório (consulta e operação de tela)"
 dependencies:
   tools:
     - type: "mcp"

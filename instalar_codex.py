@@ -9,7 +9,7 @@ O que faz:
    Se já existir uma skill com o mesmo nome e conteúdo diferente, para ANTES de
    escrever e avisa (faça backup fora da pasta de skills e rode de novo com --substituir).
 2. Liga o conector da Academia no Codex (codex mcp add ... --url ...), se ainda não estiver.
-3. Diz o último passo: `codex mcp login academia-de-contadores` (abre o login no navegador).
+3. Mostra o login do Executor ao vivo, quando `codex mcp add` pedir autorização.
 Não executa scripts das skills e não mexe em outras configurações.
 """
 import argparse, filecmp, shutil, subprocess, sys, tempfile, zipfile
@@ -72,13 +72,24 @@ def main():
         print(f"Codex CLI não encontrado. Para ligar o conector depois: codex mcp add {NOME_MCP} --url {URL_MCP}")
         return
     lista = subprocess.run(["codex", "mcp", "list"], capture_output=True, text=True)
-    if NOME_MCP in lista.stdout:
+    if lista.returncode:
+        print("Não consegui conferir os conectores do Codex. Veja o erro do CLI e tente de novo.", file=sys.stderr)
+        if lista.stderr:
+            print(lista.stderr.strip(), file=sys.stderr)
+        return lista.returncode
+    if any(linha.split()[:1] == [NOME_MCP] for linha in lista.stdout.splitlines()):
         print(f"Conector {NOME_MCP} já estava ligado.")
+        print(f"Se o Codex solicitar autenticação, rode `codex mcp login {NOME_MCP}` com o e-mail da Academia.")
     else:
-        r = subprocess.run(["codex", "mcp", "add", NOME_MCP, "--url", URL_MCP], capture_output=True, text=True)
-        print(r.stdout.strip() or r.stderr.strip() or f"Conector {NOME_MCP} ligado.")
-    print(f"Último passo: rode `codex mcp login {NOME_MCP}` e faça login com o e-mail da Academia. Depois abra uma conversa nova.")
+        print("O Codex pode abrir o login do Executor agora. Acompanhe o link e as mensagens abaixo. O comando pode esperar sua autenticação.", flush=True)
+        r = subprocess.run(["codex", "mcp", "add", NOME_MCP, "--url", URL_MCP])
+        if r.returncode:
+            print("O Codex não concluiu a conexão. Verifique o erro e confira o cadastro com codex mcp list.", file=sys.stderr)
+            return r.returncode
+        print(f"Conector {NOME_MCP} ligado. Se o login não tiver sido concluído, rode `codex mcp login {NOME_MCP}`.")
+    print("Depois abra uma conversa nova.")
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
