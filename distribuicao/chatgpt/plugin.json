@@ -1,6 +1,6 @@
 {
   "name": "kit-ia-escritorio-contabil",
-  "version": "0.3.5-chatgpt.1",
+  "version": "0.3.5-chatgpt.2",
   "description": "Skills do escritório contábil conectadas à Academia.",
   "author": {
     "name": "Academia de Contadores"
@@ -10,7 +10,11 @@
   "interface": {
     "displayName": "Kit CEO Contábil com IA",
     "shortDescription": "Gerente e rotinas contábeis",
-    "longDescription": "Piloto não homologado do kit da Academia de Contadores. Requer conexão e acesso ativo ao Kit Alunas.",
+    "longDescription": "Kit piloto da Academia de Contadores. No ChatGPT web, configure a conexão MCP personalizada com o Executor e entre com sua conta ativa. Conexão e cardápio foram observados em uma conta Plus; outras rotinas ainda precisam de teste.",
+    "defaultPrompt": [
+      "Gerente, o que você pode fazer por mim?",
+      "Gerente, organize as prioridades do meu escritório nesta semana."
+    ],
     "logo": "./icon.svg",
     "developerName": "Academia de Contadores",
     "category": "Productivity",
