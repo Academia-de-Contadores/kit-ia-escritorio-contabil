@@ -63,3 +63,9 @@ O acesso acompanha a sua matrícula. Se o login não aceitar o seu e-mail, se o 
 ## Feedback
 
 Se uma skill errar ou não funcionar, peça "Gerente, quero mandar um feedback". A skill `ac-feedback` monta a mensagem `#FEEDBACK-IA` com o que você pediu, o que aconteceu e o que esperava. Você envia para a Day IA no WhatsApp e a equipe registra e corrige.
+
+## ChatGPT web — ZIP piloto
+
+Há uma distribuição de teste separada para o ChatGPT, gerada das mesmas skills públicas. Em 16/12/2026, uma conta Plus importou o ZIP no navegador e acessou o cardápio após adicionar **Plugins → Adicionar → Adicionar servidor MCP personalizado** com `https://executor.alltius.dev/mcp` e OAuth. Consulte [Instalar e testar no ChatGPT](docs/INSTALAR-NO-CHATGPT.md) para os passos completos. O teste confirma conexão e cardápio nessa conta; as outras rotinas ainda precisam de validação.
+
+Para a equipe preparar o arquivo, consulte [a embalagem ChatGPT](distribuicao/chatgpt/README.md). Não é preciso outro ZIP a cada uso: o conteúdo das 25 skills remotas é buscado novamente no Executor. Para usar uma atualização numa conversa já aberta, peça para recarregar a skill ou abra outra conversa. O ZIP pessoal é uma cópia e precisa ser atualizado quando mudarem as instruções ou os arquivos do pacote; não recebe automaticamente essas versões do GitHub. A conexão OAuth permanece independente do ZIP e não precisa ser recriada a cada conversa.

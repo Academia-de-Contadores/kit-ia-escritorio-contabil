@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "academia-de-contadores": {
+      "url": "https://executor.alltius.dev/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://executor.alltius.dev/api/auth/oauth2/authorize",
+            "tokenUrl": "https://executor.alltius.dev/api/auth/oauth2/token",
+            "registrationUrl": "https://executor.alltius.dev/api/auth/oauth2/register",
+            "client": {
+              "mode": "dcr"
+            }
+          }
+        }
+      }
+    }
+  }
+}

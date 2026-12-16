@@ -1,0 +1,42 @@
+name: Plugin ChatGPT
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s tests -v
+      - run: python3 scripts/gerar_zip_chatgpt.py
+
+  publicar:
+    needs: validar
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && github.repository == 'Academia-de-Contadores/kit-ia-escritorio-contabil'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency:
+      group: chatgpt-latest
+      cancel-in-progress: false
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - run: python3 scripts/gerar_zip_chatgpt.py
+      - name: Conferir e publicar o ZIP
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: python3 scripts/publicar_chatgpt.py
