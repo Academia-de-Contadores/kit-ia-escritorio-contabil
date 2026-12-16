@@ -1,0 +1,4 @@
+# Pacotes locais de teste; publicação é uma ação separada.
+/dist/
+__pycache__/
+*.py[cod]

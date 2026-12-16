@@ -63,3 +63,9 @@ O acesso acompanha a sua matrícula. Se o login não aceitar o seu e-mail, se o 
 ## Feedback
 
 Se uma skill errar ou não funcionar, peça "Gerente, quero mandar um feedback". A skill `ac-feedback` monta a mensagem `#FEEDBACK-IA` com o que você pediu, o que aconteceu e o que esperava. Você envia para a Day IA no WhatsApp e a equipe registra e corrige.
+
+## ChatGPT — ZIP piloto
+
+Há uma distribuição de teste separada para o aplicativo ChatGPT, gerada das mesmas skills públicas. Consulte [Instalar e testar no ChatGPT](docs/INSTALAR-NO-CHATGPT.md) para importação, login e verificação. O piloto ainda depende de homologação na conta de destino; não altera os caminhos Claude e Codex acima.
+
+Para a equipe preparar o arquivo, consulte [a embalagem ChatGPT](distribuicao/chatgpt/README.md). Importar um ZIP pessoal cria uma cópia; não significa publicação no catálogo nem atualização automática do pacote.

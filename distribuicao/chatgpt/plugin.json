@@ -1,0 +1,22 @@
+{
+  "name": "kit-ia-escritorio-contabil",
+  "version": "0.3.5-chatgpt.1",
+  "description": "Skills do escritório contábil conectadas à Academia.",
+  "author": {
+    "name": "Academia de Contadores"
+  },
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Kit CEO Contábil com IA",
+    "shortDescription": "Gerente e rotinas contábeis",
+    "longDescription": "Piloto não homologado do kit da Academia de Contadores. Requer conexão e acesso ativo ao Kit Alunas.",
+    "logo": "./icon.svg",
+    "developerName": "Academia de Contadores",
+    "category": "Productivity",
+    "capabilities": [
+      "Read"
+    ],
+    "composerIcon": "./icon.svg"
+  }
+}
